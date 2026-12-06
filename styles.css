@@ -1,0 +1,358 @@
+:root {
+  --bg: #070b14;
+  --card-bg: #0c1322;
+  --surface: #111b2e;
+  --border: #223250;
+  --text: #f1f5f9;
+  --muted: #94a3b8;
+  --accent: #00d4ff;
+  --gold: #fff200;
+  --magenta: #ec0c8c;
+  --whatsapp: #25d366;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+  background: radial-gradient(circle at top right, #111c33 0%, var(--bg) 55%);
+  color: var(--text);
+  line-height: 1.5;
+  min-height: 100vh;
+}
+
+.container {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 20px 16px 48px;
+}
+
+/* Top Bar */
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.brand-mini {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  font-size: 1.05rem;
+}
+
+.brand-mini img {
+  width: 34px;
+  height: 34px;
+  border-radius: 8px;
+}
+
+.lang-switch {
+  display: inline-flex;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  padding: 3px;
+}
+
+.lang-btn {
+  border: none;
+  background: transparent;
+  color: var(--muted);
+  font-weight: 700;
+  font-size: 0.85rem;
+  padding: 6px 14px;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.lang-btn.active {
+  background: var(--accent);
+  color: #04101d;
+}
+
+/* Section 1: 16:9 Digital Business Card */
+.card-stage {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 36px;
+}
+
+.biz-card {
+  width: 100%;
+  max-width: 960px;
+  aspect-ratio: 16 / 9;
+  background:
+    linear-gradient(rgba(0, 212, 255, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0, 212, 255, 0.04) 1px, transparent 1px),
+    linear-gradient(135deg, #0b1324 0%, #070b14 60%, #160b1d 100%);
+  background-size: 28px 28px, 28px 28px, 100% 100%;
+  border: 2px solid #26395c;
+  border-radius: 20px;
+  padding: 28px 32px;
+  display: grid;
+  grid-template-columns: 1.55fr 0.75fr;
+  gap: 24px;
+  align-items: center;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
+  position: relative;
+  overflow: hidden;
+}
+
+.card-left {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 100%;
+  gap: 12px;
+}
+
+.card-kicker {
+  display: inline-block;
+  align-self: flex-start;
+  background: rgba(0, 212, 255, 0.14);
+  border: 1px solid rgba(0, 212, 255, 0.35);
+  color: var(--accent);
+  font-size: 0.82rem;
+  font-weight: 700;
+  padding: 4px 12px;
+  border-radius: 999px;
+  letter-spacing: 0.04em;
+}
+
+.card-title {
+  font-size: clamp(2rem, 4.2vw, 3.1rem);
+  font-weight: 900;
+  letter-spacing: 0.06em;
+  line-height: 1.05;
+  color: #ffffff;
+}
+
+.card-title span {
+  color: var(--gold);
+}
+
+.card-sub {
+  font-size: clamp(0.95rem, 1.6vw, 1.18rem);
+  color: #cbd5e1;
+  font-weight: 500;
+}
+
+.card-specs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin: 4px 0;
+}
+
+.spec-pill {
+  background: rgba(17, 27, 46, 0.9);
+  border: 1px solid #2a3e63;
+  border-left: 4px solid var(--accent);
+  border-radius: 10px;
+  padding: 9px 12px;
+  font-size: clamp(0.85rem, 1.3vw, 1rem);
+  font-weight: 700;
+  color: #f8fafc;
+}
+
+.spec-pill.alt {
+  border-left-color: var(--magenta);
+}
+
+.card-footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding-top: 8px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.card-meta {
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: var(--gold);
+}
+
+.card-wa-badge {
+  background: var(--whatsapp);
+  color: #052210;
+  font-weight: 800;
+  font-size: 0.92rem;
+  padding: 7px 14px;
+  border-radius: 10px;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.card-right {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  text-align: center;
+}
+
+.logo-frame {
+  width: clamp(130px, 18vw, 210px);
+  height: clamp(130px, 18vw, 210px);
+  border-radius: 28px;
+  padding: 10px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 2px solid rgba(236, 12, 140, 0.55);
+  box-shadow: 0 0 36px rgba(236, 12, 140, 0.25);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.logo-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  border-radius: 20px;
+}
+
+.card-domain {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--muted);
+  letter-spacing: 0.04em;
+}
+
+/* Action Buttons under card */
+.card-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: center;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px 20px;
+  border-radius: 12px;
+  font-weight: 800;
+  font-size: 0.98rem;
+  cursor: pointer;
+  border: none;
+  text-decoration: none;
+  transition: transform 0.15s, opacity 0.15s;
+}
+
+.btn:hover {
+  transform: translateY(-1px);
+  opacity: 0.95;
+}
+
+.btn-wa {
+  background: var(--whatsapp);
+  color: #04210f;
+}
+
+.btn-dl {
+  background: var(--surface);
+  color: var(--text);
+  border: 1px solid var(--border);
+}
+
+/* Section 2: Specialties Detail */
+.section-head {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.section-head h2 {
+  font-size: clamp(1.4rem, 2.8vw, 2rem);
+  font-weight: 800;
+  margin-bottom: 6px;
+}
+
+.section-head p {
+  color: var(--muted);
+  font-size: 1rem;
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 16px;
+}
+
+.service-card {
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 14px;
+}
+
+.service-icon {
+  font-size: 1.8rem;
+  margin-bottom: 6px;
+}
+
+.service-card h3 {
+  font-size: 1.2rem;
+  font-weight: 800;
+  color: #fff;
+  margin-bottom: 8px;
+}
+
+.service-card p {
+  color: #cbd5e1;
+  font-size: 0.98rem;
+}
+
+.service-link {
+  color: var(--accent);
+  font-weight: 700;
+  text-decoration: none;
+  font-size: 0.92rem;
+}
+
+footer {
+  margin-top: 40px;
+  text-align: center;
+  color: var(--muted);
+  font-size: 0.88rem;
+  border-top: 1px solid var(--border);
+  padding-top: 20px;
+}
+
+@media (max-width: 720px) {
+  .biz-card {
+    aspect-ratio: auto;
+    grid-template-columns: 1fr;
+    padding: 20px;
+  }
+  .card-right {
+    order: -1;
+  }
+  .card-specs {
+    grid-template-columns: 1fr;
+  }
+}

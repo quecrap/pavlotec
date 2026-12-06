@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PAVLOTEC · Ingeniería práctica para tu hogar · Tijuana, B.C.</title>
+  <meta name="description" content="PAVLOTEC — Servicio técnico y mantenimiento residencial en Tijuana, B.C. Plomería e hidráulica, electricidad residencial, redes Wi-Fi/telemetría y soporte técnico. Sábado y domingo, 100% bilingüe." />
+  <link rel="icon" type="image/svg+xml" href="assets/logo-pavlotec.svg" />
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js" defer></script>
+</head>
+<body>
+  <div class="container">
+    <!-- Top Bar + Language Switcher -->
+    <header class="topbar">
+      <div class="brand-mini">
+        <img src="assets/logo-pavlotec.svg" alt="Logo PAVLOTEC" />
+        <span>PAVLOTEC · TIJUANA</span>
+      </div>
+      <div class="lang-switch" role="group" aria-label="Language switcher">
+        <button class="lang-btn active" id="btn-es" onclick="setLang('es')">ESPAÑOL</button>
+        <button class="lang-btn" id="btn-en" onclick="setLang('en')">ENGLISH</button>
+      </div>
+    </header>
+
+    <!-- Section 1: 16:9 Digital Business Card (Exportable as PNG) -->
+    <section class="card-stage">
+      <div class="biz-card" id="pavlotec-card">
+        <div class="card-left">
+          <div>
+            <span class="card-kicker" data-i18n="kicker">TIJUANA, B.C. · SÁBADO Y DOMINGO · 100% BILINGÜE</span>
+            <h1 class="card-title">PAVLO<span>TEC</span></h1>
+            <p class="card-sub" data-i18n="subtitle">Ingeniería práctica para tu hogar · Tijuana, B.C.</p>
+          </div>
+
+          <div class="card-specs">
+            <div class="spec-pill" data-i18n="spec1">💧 Plomería e Hidráulica</div>
+            <div class="spec-pill alt" data-i18n="spec2">⚡ Electricidad Residencial</div>
+            <div class="spec-pill alt" data-i18n="spec3">📡 Redes, Wi-Fi y Telemetría</div>
+            <div class="spec-pill" data-i18n="spec4">💻 Soporte Técnico y Cómputo</div>
+          </div>
+
+          <div class="card-footer">
+            <span class="card-meta" data-i18n="avail">Atención Sábado y Domingo · Español / English</span>
+            <span class="card-wa-badge" id="card-wa-display">WhatsApp: [PON_AQUI_TU_NUMERO]</span>
+          </div>
+        </div>
+
+        <div class="card-right">
+          <div class="logo-frame">
+            <img src="assets/logo-pavlotec.png" alt="Emblema PAVLOTEC" />
+          </div>
+          <div class="card-domain">quecrap.github.io/pavlotec</div>
+        </div>
+      </div>
+
+      <div class="card-actions">
+        <a class="btn btn-wa" id="main-wa-btn" href="#" target="_blank" rel="noopener" data-i18n="waBtn">
+          💬 Cotizar por WhatsApp ahora
+        </a>
+        <button class="btn btn-dl" id="download-btn" onclick="descargarTarjetaPNG()" data-i18n="dlBtn">
+          📥 Descargar Tarjeta PNG
+        </button>
+      </div>
+    </section>
+
+    <!-- Section 2: 4 Core Specialties -->
+    <section>
+      <div class="section-head">
+        <h2 data-i18n="servicesTitle">4 Especialidades para resolver tu hogar</h2>
+        <p data-i18n="servicesSub">Diagnóstico honesto, trabajo limpio y soluciones duraderas en Tijuana.</p>
+      </div>
+
+      <div class="services-grid">
+        <article class="service-card">
+          <div>
+            <div class="service-icon">💧</div>
+            <h3 data-i18n="s1Title">Plomería e Hidráulica</h3>
+            <p data-i18n="s1Desc">Fugas, bombas de agua, presurizadores e hidroneumáticos, flotadores, tinacos y sistemas de filtración / ósmosis inversa.</p>
+          </div>
+          <a class="service-link wa-topic" data-topic-es="Plomería e Hidráulica" data-topic-en="Plumbing & Hydraulics" href="#" target="_blank" rel="noopener" data-i18n="askService">Solicitar visita →</a>
+        </article>
+
+        <article class="service-card">
+          <div>
+            <div class="service-icon">⚡</div>
+            <h3 data-i18n="s2Title">Electricidad Residencial</h3>
+            <p data-i18n="s2Desc">Detección de cortos, apagadores, contactos, luminarias, sensores de movimiento y protecciones eléctricas.</p>
+          </div>
+          <a class="service-link wa-topic" data-topic-es="Electricidad Residencial" data-topic-en="Residential Electrical" href="#" target="_blank" rel="noopener" data-i18n="askService">Solicitar visita →</a>
+        </article>
+
+        <article class="service-card">
+          <div>
+            <div class="service-icon">📡</div>
+            <h3 data-i18n="s3Title">Redes, Wi-Fi y Telemetría</h3>
+            <p data-i18n="s3Desc">Mejora de señal Wi-Fi en toda la casa, cableado estructurado, cámaras de seguridad y automatización residencial.</p>
+          </div>
+          <a class="service-link wa-topic" data-topic-es="Redes, Wi-Fi y Telemetría" data-topic-en="Networking, Wi-Fi & Telemetry" href="#" target="_blank" rel="noopener" data-i18n="askService">Solicitar visita →</a>
+        </article>
+
+        <article class="service-card">
+          <div>
+            <div class="service-icon">💻</div>
+            <h3 data-i18n="s4Title">Soporte Técnico y Cómputo</h3>
+            <p data-i18n="s4Desc">Diagnóstico, reparación, optimización de PC y Mac, respaldos y configuración de equipos en casa u oficina.</p>
+          </div>
+          <a class="service-link wa-topic" data-topic-es="Soporte Técnico y Cómputo" data-topic-en="IT Support & Computers" href="#" target="_blank" rel="noopener" data-i18n="askService">Solicitar visita →</a>
+        </article>
+      </div>
+    </section>
+
+    <footer>
+      <p data-i18n="footerText">PAVLOTEC · Ingeniería práctica para tu hogar · Tijuana, Baja California · Atención sábado y domingo (ES / EN)</p>
+    </footer>
+  </div>
+
+  <script>
+    // =========================================================================
+    // CONFIGURACIÓN RÁPIDA: Reemplaza únicamente este valor con tu WhatsApp real
+    // Ejemplo México (10 dígitos + 521): "5216641234567"
+    // =========================================================================
+    const WHATSAPP_NUMBER = "[PON_AQUI_TU_NUMERO]";
+
+    const I18N = {
+      es: {
+        kicker: "TIJUANA, B.C. · SÁBADO Y DOMINGO · 100% BILINGÜE",
+        subtitle: "Ingeniería práctica para tu hogar · Tijuana, B.C.",
+        spec1: "💧 Plomería e Hidráulica",
+        spec2: "⚡ Electricidad Residencial",
+        spec3: "📡 Redes, Wi-Fi y Telemetría",
+        spec4: "💻 Soporte Técnico y Cómputo",
+        avail: "Atención Sábado y Domingo · Español / English",
+        waBtn: "💬 Cotizar por WhatsApp ahora",
+        dlBtn: "📥 Descargar Tarjeta PNG",
+        servicesTitle: "4 Especialidades para resolver tu hogar",
+        servicesSub: "Diagnóstico honesto, trabajo limpio y soluciones duraderas en Tijuana.",
+        s1Title: "Plomería e Hidráulica",
+        s1Desc: "Fugas, bombas de agua, presurizadores e hidroneumáticos, flotadores, tinacos y sistemas de filtración / ósmosis inversa.",
+        s2Title: "Electricidad Residencial",
+        s2Desc: "Detección de cortos, apagadores, contactos, luminarias, sensores de movimiento y protecciones eléctricas.",
+        s3Title: "Redes, Wi-Fi y Telemetría",
+        s3Desc: "Mejora de señal Wi-Fi en toda la casa, cableado estructurado, cámaras de seguridad y automatización residencial.",
+        s4Title: "Soporte Técnico y Cómputo",
+        s4Desc: "Diagnóstico, reparación, optimización de PC y Mac, respaldos y configuración de equipos en casa u oficina.",
+        askService: "Solicitar visita →",
+        footerText: "PAVLOTEC · Ingeniería práctica para tu hogar · Tijuana, Baja California · Atención sábado y domingo (ES / EN)",
+        waGreeting: "Hola PAVLOTEC, vi su tarjeta y necesito cotización para:"
+      },
+      en: {
+        kicker: "TIJUANA, B.C. · WEEKENDS (SAT & SUN) · 100% BILINGUAL",
+        subtitle: "Practical home engineering & repair · Tijuana, B.C.",
+        spec1: "💧 Plumbing & Hydraulics",
+        spec2: "⚡ Residential Electrical",
+        spec3: "📡 Wi-Fi, Networks & Telemetry",
+        spec4: "💻 Tech Support & Computers",
+        avail: "Saturday & Sunday Service · English / Español",
+        waBtn: "💬 Get a Quote on WhatsApp",
+        dlBtn: "📥 Download Card PNG",
+        servicesTitle: "4 Core Specialties for Your Home",
+        servicesSub: "Honest diagnostics, clean workmanship, and lasting solutions in Tijuana.",
+        s1Title: "Plumbing & Hydraulics",
+        s1Desc: "Leaks, water pumps, pressure boosters, tank floats, water storage, and filtration / reverse osmosis systems.",
+        s2Title: "Residential Electrical",
+        s2Desc: "Short-circuit troubleshooting, switches, outlets, lighting, motion sensors, and electrical protection.",
+        s3Title: "Wi-Fi, Networks & Telemetry",
+        s3Desc: "Whole-home Wi-Fi coverage, structured cabling, security cameras, and smart home automation.",
+        s4Title: "Tech Support & Computers",
+        s4Desc: "Diagnostics, repair, PC/Mac optimization, backups, and home/office equipment setup.",
+        askService: "Request service →",
+        footerText: "PAVLOTEC · Practical home engineering · Tijuana, Baja California · Weekend service (EN / ES)",
+        waGreeting: "Hi PAVLOTEC, I saw your card and would like a quote for:"
+      }
+    };
+
+    let currentLang = "es";
+
+    function buildWaUrl(topic) {
+      const cleanNum = WHATSAPP_NUMBER.replace(/[^\d]/g, "");
+      const baseMsg = topic ? `${I18N[currentLang].waGreeting} ${topic}` : I18N[currentLang].waGreeting;
+      if (!cleanNum || cleanNum.length < 10) {
+        return `https://wa.me/?text=${encodeURIComponent(baseMsg)}`;
+      }
+      return `https://wa.me/${cleanNum}?text=${encodeURIComponent(baseMsg)}`;
+    }
+
+    function updateWaLinks() {
+      const display = document.getElementById("card-wa-display");
+      const cleanNum = WHATSAPP_NUMBER.replace(/[^\d]/g, "");
+      display.textContent = cleanNum.length >= 10
+        ? `WhatsApp: +${cleanNum}`
+        : `WhatsApp: ${WHATSAPP_NUMBER}`;
+
+      document.getElementById("main-wa-btn").href = buildWaUrl("");
+      document.querySelectorAll(".wa-topic").forEach(el => {
+        const topic = currentLang === "es" ? el.dataset.topicEs : el.dataset.topicEn;
+        el.href = buildWaUrl(topic);
+      });
+    }
+
+    function setLang(lang) {
+      currentLang = lang;
+      document.documentElement.lang = lang;
+      document.getElementById("btn-es").classList.toggle("active", lang === "es");
+      document.getElementById("btn-en").classList.toggle("active", lang === "en");
+
+      document.querySelectorAll("[data-i18n]").forEach(el => {
+        const key = el.getAttribute("data-i18n");
+        if (I18N[lang][key]) el.textContent = I18N[lang][key];
+      });
+      updateWaLinks();
+    }
+
+    async function descargarTarjetaPNG() {
+      const btn = document.getElementById("download-btn");
+      const original = btn.textContent;
+      btn.textContent = currentLang === "es" ? "⏳ Generando PNG..." : "⏳ Generating PNG...";
+      btn.disabled = true;
+      try {
+        const card = document.getElementById("pavlotec-card");
+        const canvas = await html2canvas(card, {
+          scale: 2,
+          useCORS: true,
+          backgroundColor: "#070b14"
+        });
+        const link = document.createElement("a");
+        link.download = `pavlotec-tarjeta-${currentLang}.png`;
+        link.href = canvas.toDataURL("image/png");
+        link.click();
+      } catch (err) {
+        alert("No se pudo generar el PNG automáticamente en este navegador.");
+      } finally {
+        btn.textContent = original;
+        btn.disabled = false;
+      }
+    }
+
+    updateWaLinks();
+  </script>
+</body>
+</html>
