@@ -6,6 +6,9 @@
   <title>PAVLOTEC · Ingeniería práctica para tu hogar · Tijuana, B.C.</title>
   <meta name="description" content="PAVLOTEC — Servicio técnico y mantenimiento residencial en Tijuana, B.C. Plomería e hidráulica, electricidad residencial, redes Wi-Fi/telemetría y soporte técnico. Sábado y domingo, 100% bilingüe." />
   <link rel="icon" type="image/svg+xml" href="assets/logo-pavlotec.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
   <script src="https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js" defer></script>
 </head>
@@ -15,103 +18,259 @@
     <header class="topbar">
       <div class="brand-mini">
         <img src="assets/logo-pavlotec.svg" alt="Logo PAVLOTEC" />
-        <span>PAVLOTEC · TIJUANA</span>
+        <div class="brand-mini-text">
+          <span class="brand-mini-name">PAVLOTEC</span>
+          <span class="brand-mini-loc">TIJUANA, B.C.</span>
+        </div>
       </div>
-      <div class="lang-switch" role="group" aria-label="Language switcher">
-        <button class="lang-btn active" id="btn-es" onclick="setLang('es')">ESPAÑOL</button>
-        <button class="lang-btn" id="btn-en" onclick="setLang('en')">ENGLISH</button>
+
+      <div class="topbar-right">
+        <span class="status-badge">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span data-i18n="topStatus">SÁB &amp; DOM · ES / EN</span>
+        </span>
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <button class="lang-btn active" id="btn-es" type="button" onclick="setLang('es')">ES</button>
+          <button class="lang-btn" id="btn-en" type="button" onclick="setLang('en')">EN</button>
+        </div>
       </div>
     </header>
 
     <!-- Section 1: 16:9 Digital Business Card (Exportable as PNG) -->
-    <section class="card-stage">
+    <section class="card-stage" aria-label="Tarjeta digital PAVLOTEC">
       <div class="biz-card" id="pavlotec-card">
+        <div class="card-accent-bar" aria-hidden="true"></div>
+
         <div class="card-left">
-          <div>
-            <span class="card-kicker" data-i18n="kicker">TIJUANA, B.C. · SÁBADO Y DOMINGO · 100% BILINGÜE</span>
+          <div class="card-header">
+            <div class="card-kicker">
+              <span class="kicker-dot" aria-hidden="true"></span>
+              <span data-i18n="kicker">TIJUANA, B.C. · SÁBADO Y DOMINGO · 100% BILINGÜE</span>
+            </div>
             <h1 class="card-title">PAVLO<span>TEC</span></h1>
             <p class="card-sub" data-i18n="subtitle">Ingeniería práctica para tu hogar · Tijuana, B.C.</p>
           </div>
 
           <div class="card-specs">
-            <div class="spec-pill" data-i18n="spec1">💧 Plomería e Hidráulica</div>
-            <div class="spec-pill alt" data-i18n="spec2">⚡ Electricidad Residencial</div>
-            <div class="spec-pill alt" data-i18n="spec3">📡 Redes, Wi-Fi y Telemetría</div>
-            <div class="spec-pill" data-i18n="spec4">💻 Soporte Técnico y Cómputo</div>
+            <div class="spec-pill">
+              <span class="spec-index">01</span>
+              <svg class="spec-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z" />
+              </svg>
+              <span class="spec-label" data-i18n="spec1">Plomería e Hidráulica</span>
+            </div>
+
+            <div class="spec-pill alt">
+              <span class="spec-index">02</span>
+              <svg class="spec-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
+              </svg>
+              <span class="spec-label" data-i18n="spec2">Electricidad Residencial</span>
+            </div>
+
+            <div class="spec-pill alt">
+              <span class="spec-index">03</span>
+              <svg class="spec-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12.55a11 11 0 0 1 14.08 0" />
+                <path d="M1.42 9a16 16 0 0 1 21.16 0" />
+                <path d="M8.53 16.11a6 6 0 0 1 6.95 0" />
+                <circle cx="12" cy="20" r="1" />
+              </svg>
+              <span class="spec-label" data-i18n="spec3">Redes, Wi-Fi y Telemetría</span>
+            </div>
+
+            <div class="spec-pill">
+              <span class="spec-index">04</span>
+              <svg class="spec-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="3" width="20" height="14" rx="2" />
+                <line x1="8" y1="21" x2="16" y2="21" />
+                <line x1="12" y1="17" x2="12" y2="21" />
+              </svg>
+              <span class="spec-label" data-i18n="spec4">Soporte Técnico y Cómputo</span>
+            </div>
           </div>
 
           <div class="card-footer">
             <span class="card-meta" data-i18n="avail">Atención Sábado y Domingo · Español / English</span>
-            <span class="card-wa-badge" id="card-wa-display">WhatsApp: 663 432 4547</span>
+            <span class="card-wa-badge" id="card-wa-badge">
+              <svg class="wa-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+              </svg>
+              <span id="card-wa-display">663 432 4547</span>
+            </span>
           </div>
         </div>
 
         <div class="card-right">
-          <div class="logo-frame">
-            <img src="assets/logo-pavlotec.png" alt="Emblema PAVLOTEC" />
+          <div class="logo-stage">
+            <div class="logo-glow" aria-hidden="true"></div>
+            <div class="logo-frame">
+              <img src="assets/logo-pavlotec.png" alt="Emblema PAVLOTEC" />
+            </div>
           </div>
-          <div class="card-domain">quecrap.github.io/pavlotec</div>
+          <div class="card-domain-wrap">
+            <span class="card-domain-label">WEB</span>
+            <span class="card-domain">quecrap.github.io/pavlotec</span>
+          </div>
         </div>
       </div>
 
       <div class="card-actions">
-        <a class="btn btn-wa" id="main-wa-btn" href="#" target="_blank" rel="noopener" data-i18n="waBtn">
-          💬 Cotizar por WhatsApp ahora
+        <a class="btn btn-wa" id="main-wa-btn" href="#" target="_blank" rel="noopener">
+          <svg class="btn-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+          </svg>
+          <span data-i18n="waBtn">Cotizar por WhatsApp ahora</span>
         </a>
-        <button class="btn btn-dl" id="download-btn" onclick="descargarTarjetaPNG()" data-i18n="dlBtn">
-          📥 Descargar Tarjeta PNG
+        <button class="btn btn-dl" id="download-btn" type="button" onclick="descargarTarjetaPNG()">
+          <svg class="btn-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+            <polyline points="7 10 12 15 17 10" />
+            <line x1="12" y1="15" x2="12" y2="3" />
+          </svg>
+          <span id="download-btn-label" data-i18n="dlBtn">Descargar Tarjeta PNG</span>
         </button>
       </div>
     </section>
 
+    <!-- Trust / Methodology Strip -->
+    <section class="trust-strip" aria-label="Estándar de servicio">
+      <div class="trust-item">
+        <span class="trust-num">01</span>
+        <div>
+          <h3 data-i18n="t1Title">Diagnóstico Preciso</h3>
+          <p data-i18n="t1Desc">Evaluación técnica clara antes de intervenir. Sin conjeturas ni costos ocultos.</p>
+        </div>
+      </div>
+      <div class="trust-item">
+        <span class="trust-num">02</span>
+        <div>
+          <h3 data-i18n="t2Title">Ejecución Limpia</h3>
+          <p data-i18n="t2Desc">Instalaciones ordenadas, calibradas y con estándar residencial duradero.</p>
+        </div>
+      </div>
+      <div class="trust-item">
+        <span class="trust-num">03</span>
+        <div>
+          <h3 data-i18n="t3Title">Fin de Semana · Bilingüe</h3>
+          <p data-i18n="t3Desc">Atención directa sábado y domingo en Tijuana, 100% en Español o English.</p>
+        </div>
+      </div>
+    </section>
+
     <!-- Section 2: 4 Core Specialties -->
-    <section>
+    <section class="services-section">
       <div class="section-head">
+        <span class="section-kicker" data-i18n="servicesKicker">CAPACIDADES TÉCNICAS</span>
         <h2 data-i18n="servicesTitle">4 Especialidades para resolver tu hogar</h2>
         <p data-i18n="servicesSub">Diagnóstico honesto, trabajo limpio y soluciones duraderas en Tijuana.</p>
       </div>
 
       <div class="services-grid">
         <article class="service-card">
-          <div>
-            <div class="service-icon">💧</div>
+          <div class="service-top">
+            <div class="service-head-row">
+              <div class="service-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z" />
+                </svg>
+              </div>
+              <span class="service-num">01</span>
+            </div>
             <h3 data-i18n="s1Title">Plomería e Hidráulica</h3>
             <p data-i18n="s1Desc">Fugas, bombas de agua, presurizadores e hidroneumáticos, flotadores, tinacos y sistemas de filtración / ósmosis inversa.</p>
           </div>
-          <a class="service-link wa-topic" data-topic-es="Plomería e Hidráulica" data-topic-en="Plumbing & Hydraulics" href="#" target="_blank" rel="noopener" data-i18n="askService">Solicitar visita →</a>
+          <a class="service-link wa-topic" data-topic-es="Plomería e Hidráulica" data-topic-en="Plumbing & Hydraulics" href="#" target="_blank" rel="noopener">
+            <span data-i18n="askService">Solicitar visita</span>
+            <svg class="arrow-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="5" y1="12" x2="19" y2="12" />
+              <polyline points="12 5 19 12 12 19" />
+            </svg>
+          </a>
         </article>
 
         <article class="service-card">
-          <div>
-            <div class="service-icon">⚡</div>
+          <div class="service-top">
+            <div class="service-head-row">
+              <div class="service-icon alt">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
+                </svg>
+              </div>
+              <span class="service-num">02</span>
+            </div>
             <h3 data-i18n="s2Title">Electricidad Residencial</h3>
             <p data-i18n="s2Desc">Detección de cortos, apagadores, contactos, luminarias, sensores de movimiento y protecciones eléctricas.</p>
           </div>
-          <a class="service-link wa-topic" data-topic-es="Electricidad Residencial" data-topic-en="Residential Electrical" href="#" target="_blank" rel="noopener" data-i18n="askService">Solicitar visita →</a>
+          <a class="service-link wa-topic" data-topic-es="Electricidad Residencial" data-topic-en="Residential Electrical" href="#" target="_blank" rel="noopener">
+            <span data-i18n="askService">Solicitar visita</span>
+            <svg class="arrow-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="5" y1="12" x2="19" y2="12" />
+              <polyline points="12 5 19 12 12 19" />
+            </svg>
+          </a>
         </article>
 
         <article class="service-card">
-          <div>
-            <div class="service-icon">📡</div>
+          <div class="service-top">
+            <div class="service-head-row">
+              <div class="service-icon alt">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 12.55a11 11 0 0 1 14.08 0" />
+                  <path d="M1.42 9a16 16 0 0 1 21.16 0" />
+                  <path d="M8.53 16.11a6 6 0 0 1 6.95 0" />
+                  <circle cx="12" cy="20" r="1" />
+                </svg>
+              </div>
+              <span class="service-num">03</span>
+            </div>
             <h3 data-i18n="s3Title">Redes, Wi-Fi y Telemetría</h3>
             <p data-i18n="s3Desc">Mejora de señal Wi-Fi en toda la casa, cableado estructurado, cámaras de seguridad y automatización residencial.</p>
           </div>
-          <a class="service-link wa-topic" data-topic-es="Redes, Wi-Fi y Telemetría" data-topic-en="Networking, Wi-Fi & Telemetry" href="#" target="_blank" rel="noopener" data-i18n="askService">Solicitar visita →</a>
+          <a class="service-link wa-topic" data-topic-es="Redes, Wi-Fi y Telemetría" data-topic-en="Networking, Wi-Fi & Telemetry" href="#" target="_blank" rel="noopener">
+            <span data-i18n="askService">Solicitar visita</span>
+            <svg class="arrow-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="5" y1="12" x2="19" y2="12" />
+              <polyline points="12 5 19 12 12 19" />
+            </svg>
+          </a>
         </article>
 
         <article class="service-card">
-          <div>
-            <div class="service-icon">💻</div>
+          <div class="service-top">
+            <div class="service-head-row">
+              <div class="service-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="2" y="3" width="20" height="14" rx="2" />
+                  <line x1="8" y1="21" x2="16" y2="21" />
+                  <line x1="12" y1="17" x2="12" y2="21" />
+                </svg>
+              </div>
+              <span class="service-num">04</span>
+            </div>
             <h3 data-i18n="s4Title">Soporte Técnico y Cómputo</h3>
             <p data-i18n="s4Desc">Diagnóstico, reparación, optimización de PC y Mac, respaldos y configuración de equipos en casa u oficina.</p>
           </div>
-          <a class="service-link wa-topic" data-topic-es="Soporte Técnico y Cómputo" data-topic-en="IT Support & Computers" href="#" target="_blank" rel="noopener" data-i18n="askService">Solicitar visita →</a>
+          <a class="service-link wa-topic" data-topic-es="Soporte Técnico y Cómputo" data-topic-en="IT Support & Computers" href="#" target="_blank" rel="noopener">
+            <span data-i18n="askService">Solicitar visita</span>
+            <svg class="arrow-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="5" y1="12" x2="19" y2="12" />
+              <polyline points="12 5 19 12 12 19" />
+            </svg>
+          </a>
         </article>
       </div>
     </section>
 
-    <footer>
-      <p data-i18n="footerText">PAVLOTEC · Ingeniería práctica para tu hogar · Tijuana, Baja California · Atención sábado y domingo (ES / EN)</p>
+    <footer class="site-footer">
+      <div class="footer-left">
+        <span class="footer-brand">PAVLOTEC</span>
+        <span class="footer-sep" aria-hidden="true">/</span>
+        <span data-i18n="footerText">Ingeniería práctica para tu hogar · Tijuana, Baja California · Sábado y domingo (ES / EN)</span>
+      </div>
+      <div class="footer-right">
+        <a class="footer-wa-link" id="footer-wa-link" href="#" target="_blank" rel="noopener">WhatsApp · 663 432 4547</a>
+      </div>
     </footer>
   </div>
 
@@ -124,15 +283,24 @@
 
     const I18N = {
       es: {
+        topStatus: "SÁB & DOM · ES / EN",
         kicker: "TIJUANA, B.C. · SÁBADO Y DOMINGO · 100% BILINGÜE",
         subtitle: "Ingeniería práctica para tu hogar · Tijuana, B.C.",
-        spec1: "💧 Plomería e Hidráulica",
-        spec2: "⚡ Electricidad Residencial",
-        spec3: "📡 Redes, Wi-Fi y Telemetría",
-        spec4: "💻 Soporte Técnico y Cómputo",
+        spec1: "Plomería e Hidráulica",
+        spec2: "Electricidad Residencial",
+        spec3: "Redes, Wi-Fi y Telemetría",
+        spec4: "Soporte Técnico y Cómputo",
         avail: "Atención Sábado y Domingo · Español / English",
-        waBtn: "💬 Cotizar por WhatsApp ahora",
-        dlBtn: "📥 Descargar Tarjeta PNG",
+        waBtn: "Cotizar por WhatsApp ahora",
+        dlBtn: "Descargar Tarjeta PNG",
+        dlGenerating: "Generando PNG...",
+        t1Title: "Diagnóstico Preciso",
+        t1Desc: "Evaluación técnica clara antes de intervenir. Sin conjeturas ni costos ocultos.",
+        t2Title: "Ejecución Limpia",
+        t2Desc: "Instalaciones ordenadas, calibradas y con estándar residencial duradero.",
+        t3Title: "Fin de Semana · Bilingüe",
+        t3Desc: "Atención directa sábado y domingo en Tijuana, 100% en Español o English.",
+        servicesKicker: "CAPACIDADES TÉCNICAS",
         servicesTitle: "4 Especialidades para resolver tu hogar",
         servicesSub: "Diagnóstico honesto, trabajo limpio y soluciones duraderas en Tijuana.",
         s1Title: "Plomería e Hidráulica",
@@ -143,20 +311,29 @@
         s3Desc: "Mejora de señal Wi-Fi en toda la casa, cableado estructurado, cámaras de seguridad y automatización residencial.",
         s4Title: "Soporte Técnico y Cómputo",
         s4Desc: "Diagnóstico, reparación, optimización de PC y Mac, respaldos y configuración de equipos en casa u oficina.",
-        askService: "Solicitar visita →",
-        footerText: "PAVLOTEC · Ingeniería práctica para tu hogar · Tijuana, Baja California · Atención sábado y domingo (ES / EN)",
+        askService: "Solicitar visita",
+        footerText: "Ingeniería práctica para tu hogar · Tijuana, Baja California · Sábado y domingo (ES / EN)",
         waGreeting: "Hola PAVLOTEC, vi su tarjeta y necesito cotización para:"
       },
       en: {
+        topStatus: "SAT & SUN · EN / ES",
         kicker: "TIJUANA, B.C. · WEEKENDS (SAT & SUN) · 100% BILINGUAL",
         subtitle: "Practical home engineering & repair · Tijuana, B.C.",
-        spec1: "💧 Plumbing & Hydraulics",
-        spec2: "⚡ Residential Electrical",
-        spec3: "📡 Wi-Fi, Networks & Telemetry",
-        spec4: "💻 Tech Support & Computers",
+        spec1: "Plumbing & Hydraulics",
+        spec2: "Residential Electrical",
+        spec3: "Wi-Fi, Networks & Telemetry",
+        spec4: "Tech Support & Computers",
         avail: "Saturday & Sunday Service · English / Español",
-        waBtn: "💬 Get a Quote on WhatsApp",
-        dlBtn: "📥 Download Card PNG",
+        waBtn: "Get a Quote on WhatsApp",
+        dlBtn: "Download Card PNG",
+        dlGenerating: "Generating PNG...",
+        t1Title: "Precision Diagnostics",
+        t1Desc: "Clear technical assessment before any work begins. No guesswork or hidden fees.",
+        t2Title: "Clean Execution",
+        t2Desc: "Neat, calibrated installations built to lasting residential standards.",
+        t3Title: "Weekends · Bilingual",
+        t3Desc: "Direct Saturday & Sunday service across Tijuana, 100% in English or Español.",
+        servicesKicker: "TECHNICAL CAPABILITIES",
         servicesTitle: "4 Core Specialties for Your Home",
         servicesSub: "Honest diagnostics, clean workmanship, and lasting solutions in Tijuana.",
         s1Title: "Plumbing & Hydraulics",
@@ -167,8 +344,8 @@
         s3Desc: "Whole-home Wi-Fi coverage, structured cabling, security cameras, and smart home automation.",
         s4Title: "Tech Support & Computers",
         s4Desc: "Diagnostics, repair, PC/Mac optimization, backups, and home/office equipment setup.",
-        askService: "Request service →",
-        footerText: "PAVLOTEC · Practical home engineering · Tijuana, Baja California · Weekend service (EN / ES)",
+        askService: "Request service",
+        footerText: "Practical home engineering · Tijuana, Baja California · Weekend service (EN / ES)",
         waGreeting: "Hi PAVLOTEC, I saw your card and would like a quote for:"
       }
     };
@@ -184,16 +361,24 @@
       return `https://wa.me/${cleanNum}?text=${encodeURIComponent(baseMsg)}`;
     }
 
-    function updateWaLinks() {
-      const display = document.getElementById("card-wa-display");
-      const cleanNum = WHATSAPP_NUMBER.replace(/[^\d]/g, "");
+    function formatDisplayNumber(cleanNum) {
       if (cleanNum.length === 13 && cleanNum.startsWith("521")) {
         const local = cleanNum.slice(3);
-        display.textContent = `WhatsApp: ${local.slice(0,3)} ${local.slice(3,6)} ${local.slice(6)}`;
-      } else {
-        display.textContent = cleanNum.length >= 10
-          ? `WhatsApp: +${cleanNum}`
-          : `WhatsApp: ${WHATSAPP_NUMBER}`;
+        return `${local.slice(0, 3)} ${local.slice(3, 6)} ${local.slice(6)}`;
+      }
+      return cleanNum.length >= 10 ? `+${cleanNum}` : WHATSAPP_NUMBER;
+    }
+
+    function updateWaLinks() {
+      const display = document.getElementById("card-wa-display");
+      const footerLink = document.getElementById("footer-wa-link");
+      const cleanNum = WHATSAPP_NUMBER.replace(/[^\d]/g, "");
+      const formatted = formatDisplayNumber(cleanNum);
+
+      display.textContent = formatted;
+      if (footerLink) {
+        footerLink.textContent = `WhatsApp · ${formatted}`;
+        footerLink.href = buildWaUrl("");
       }
 
       document.getElementById("main-wa-btn").href = buildWaUrl("");
@@ -218,24 +403,27 @@
 
     async function descargarTarjetaPNG() {
       const btn = document.getElementById("download-btn");
-      const original = btn.textContent;
-      btn.textContent = currentLang === "es" ? "⏳ Generando PNG..." : "⏳ Generating PNG...";
+      const label = document.getElementById("download-btn-label");
+      const original = label.textContent;
+      label.textContent = I18N[currentLang].dlGenerating;
       btn.disabled = true;
       try {
         const card = document.getElementById("pavlotec-card");
         const canvas = await html2canvas(card, {
           scale: 2,
           useCORS: true,
-          backgroundColor: "#070b14"
+          backgroundColor: "#09090b"
         });
         const link = document.createElement("a");
         link.download = `pavlotec-tarjeta-${currentLang}.png`;
         link.href = canvas.toDataURL("image/png");
         link.click();
       } catch (err) {
-        alert("No se pudo generar el PNG automáticamente en este navegador.");
+        alert(currentLang === "es"
+          ? "No se pudo generar el PNG automáticamente en este navegador."
+          : "Could not generate the PNG automatically in this browser.");
       } finally {
-        btn.textContent = original;
+        label.textContent = I18N[currentLang].dlBtn || original;
         btn.disabled = false;
       }
     }
