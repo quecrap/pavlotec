@@ -42,7 +42,7 @@
 
           <div class="card-footer">
             <span class="card-meta" data-i18n="avail">Atención Sábado y Domingo · Español / English</span>
-            <span class="card-wa-badge" id="card-wa-display">WhatsApp: [PON_AQUI_TU_NUMERO]</span>
+            <span class="card-wa-badge" id="card-wa-display">WhatsApp: 663 432 4547</span>
           </div>
         </div>
 
@@ -120,7 +120,7 @@
     // CONFIGURACIÓN RÁPIDA: Reemplaza únicamente este valor con tu WhatsApp real
     // Ejemplo México (10 dígitos + 521): "5216641234567"
     // =========================================================================
-    const WHATSAPP_NUMBER = "[PON_AQUI_TU_NUMERO]";
+    const WHATSAPP_NUMBER = "5216634324547";
 
     const I18N = {
       es: {
@@ -187,9 +187,14 @@
     function updateWaLinks() {
       const display = document.getElementById("card-wa-display");
       const cleanNum = WHATSAPP_NUMBER.replace(/[^\d]/g, "");
-      display.textContent = cleanNum.length >= 10
-        ? `WhatsApp: +${cleanNum}`
-        : `WhatsApp: ${WHATSAPP_NUMBER}`;
+      if (cleanNum.length === 13 && cleanNum.startsWith("521")) {
+        const local = cleanNum.slice(3);
+        display.textContent = `WhatsApp: ${local.slice(0,3)} ${local.slice(3,6)} ${local.slice(6)}`;
+      } else {
+        display.textContent = cleanNum.length >= 10
+          ? `WhatsApp: +${cleanNum}`
+          : `WhatsApp: ${WHATSAPP_NUMBER}`;
+      }
 
       document.getElementById("main-wa-btn").href = buildWaUrl("");
       document.querySelectorAll(".wa-topic").forEach(el => {
